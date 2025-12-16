@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Handling</title>
+</head>
+<body style="font-family: 'Arial'; background: whitesmoke;">
+    <center>
+        <h2>Error Handling</h2>
+        <br>
+        <p><b>1<sup>st</sup> Error Result: </b> <span id="first_result"></span></p>
+        <br>
+        <p><b>2<sup>nd</sup> Error Result: </b><span id="second_result"></span></p>
+    </center>
+    <br>
+    <script>
+        try {
+            document.write("<center>Hello World!</center>");
+        }catch (err) {
+            document.getElementById("first_result").innerHTML = err.message;
+        }
+
+        try {
+            doctor_ment.write("Hello Universe!");
+        }catch (err_2) {
+            document.getElementById("second_result").innerHTML = err_2.message;
+        }
+    </script>
+</body>
+</html>
